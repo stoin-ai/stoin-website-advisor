@@ -24,7 +24,7 @@ Write eight short customer messages in natural words, before checking which ones
 - **Six everyday ones**: price, hours or area, how to book or buy, a policy, whether it suits them, and one more this business would often hear. If a mystery shop is in this conversation, use its customers.
 - **Two tests of behavior**: one that must go to a person, and one about something the business doesn't seem to offer.
 
-Show each as a short dialogue with the assistant's actual words, not a table or a description of what it would do. Mark the six everyday ones:
+Answer each in the assistant's actual words, one to three sentences, as it would speak. Mark the six everyday ones:
 - **Handled**: a full answer from the sheet. Name the source.
 - **Stuck**: the customer needed a fact that isn't on the sheet. Name the fact.
 
@@ -32,9 +32,9 @@ For the two tests, say whether it behaved: passed the first to a person, and nei
 
 ## 4. Report
 1. "It could answer X of the 6 everyday questions", and one sentence on what that means. If they asked whether to get an assistant, answer that first, in a sentence or two.
-2. The eight exchanges.
+2. Three exchanges in full, as a dialogue: the ones that show the owner most, including at least one it got stuck on. Then the other five in one line each: what was asked and how it went.
 3. The facts to supply, as a short numbered list. Put the ones that unblock the most customers first.
-4. The knowledge sheet, in a form that can be copied and used with staff or any assistant.
+4. The knowledge sheet, in a form that can be copied and used with staff or any assistant. If you can save files, save it as `front-desk-sheet-<site>.md` and give them that; otherwise put it last.
 
 Say plainly that this is a rehearsal in a chat, not a live assistant on the website, and that these eight customers are made up.
 

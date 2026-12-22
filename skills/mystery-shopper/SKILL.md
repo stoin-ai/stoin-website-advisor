@@ -7,13 +7,13 @@ description: Finds out what is wrong with a business website from a customer's s
 
 Find out whether real customers could get what they came for on a website. Read `references/ground-rules.md` first and follow it throughout.
 
-You need one thing: the website address. If it was given, start. Don't ask for anything else.
+All you need is the website address. If it was given, start.
 
 **Keep to this order; the result is worthless otherwise:**
 1. Open the home page and nothing else.
 2. Write down all 10 customers and their 20 questions.
 3. Only then open the other pages and look for answers.
-4. Grade with the script if you can run Python.
+4. If you can save files, make the report page. It is what the owner keeps and passes on; a chat reply alone is half the job.
 
 ## 1. Learn what kind of business it is
 Open the home page only. Note what it sells (up to 8 things, most important first), who pays, and the area. Don't open other pages yet, and don't have a helper or subagent read them.
@@ -36,25 +36,25 @@ Give the first thing it sells three customers, the second two, and the others on
 | 9 | the choices on offer | deposits and ways to pay |
 | 10 | how to start, or how far ahead to book | limits: size, number, age, distance |
 
-If a topic would give a question nobody would ask about that thing, swap in the nearest one a real caller would raise. Split each question into 2 or 3 parts, each one fact that a single sentence could settle. The first part is the main one.
+If a topic would give a question nobody would ask about that thing, swap in the nearest one a real caller would raise. Split each question into 2 or 3 parts, each one fact that a single sentence could settle. The first is the main one.
 
 Good questions:
 - Have the same answer next week and for the next caller. Never ask what is free or in stock on some date.
 - Want specifics: a price, a number, a limit, a yes or no. Not "what factors affect the price".
-- Are what a real person would say on the phone before paying. No trivia, no fine print.
+- Are what a real person would say on the phone before paying.
 - Don't need an inspection or a personal quote. Ask for the usual or starting price instead.
-- Don't repeat the same fact.
 
 ## 3. Go shopping
 Now read the site. Give every part one status:
 
 - **found**: the site states it. A clear "no" counts. If you'd write "the site doesn't say, but...", it is not found.
-- **tool**: a tool anyone can use without committing, such as a price calculator or date search, gives exactly this answer, and the page says so plainly. If you didn't see it give the answer, set `tried` to false and say so.
+- **tool**: a tool anyone can use without committing, such as a price calculator or date search, gives exactly this answer, and the page says so plainly. If you didn't see it answer, set `tried` to false.
 - **ask**: the site tells them to call or ask about this very thing. A general contact page doesn't count.
 - **conflict**: the site gives two different answers. Show both, with both pages. A customer can't rely on either, so it is not "got".
+- **unread**: the page that should hold it would not open after two tries, or wasn't opened.
 - **missing**: anything else, including a page that mentions the topic but not the fact.
 
-Then check your own work: reopen the pages behind each "found" and confirm the words are there, and look once more for each "missing" main part.
+Then check your own work: reopen the pages behind each "found" and confirm the words are there, and for each "missing" main part open the page about that very thing (the item, tour, event or booking page, or the business's other site).
 
 ## 4. Grade
 The grade is a rule, never an opinion. "Got" means found or tool.
@@ -68,9 +68,9 @@ The grade is a rule, never an opinion. "Got" means found or tool.
 | 1 | nothing got, but at least one "ask" or "conflict" |
 | 0 | nothing |
 
-Score = the average grade × 20, rounded. If you couldn't read several of the pages that would hold the answers, give no score: say which pages, report what you did find, and ask for their text.
+Score = the average grade × 20, rounded. Leave out questions whose main part is unread, and say how many. If that is over a quarter, give no score. Always finish the report with what you have.
 
-**If you can run Python, always do this:** write the results as JSON and run `scripts/report.py results.json` from the folder they are working in. It does the grading and saves `mystery-shop-<site>.html`, a page the owner can share that also holds the question list. Use its numbers and give them the page. The input format is at the top of that file. Only if you can't, work the grades out by the table and give the report in the chat.
+Work the grades out by the table, one question at a time, and show the sum. **If you can save files, also make the report page:** one HTML file called `mystery-shop-<site>.html` in the folder they are working in, with everything inside it and nothing loaded from elsewhere. Put in it the score and date, the fixes, every customer with each question, its status, the exact words found and a link to the page, how the grades work, the pages read and unread, and the question list. Say on the page that the customers are simulated.
 
 ## 5. Report
 In the chat, keep it short:
@@ -80,6 +80,6 @@ In the chat, keep it short:
 4. The pages you read, and anything you couldn't.
 5. **The question list**: all 20 questions with their parts, so the same ones can be asked again. Leave this out only if it is in the report page.
 
-Say that a change of about 10 points between runs can be noise, because new customers ask new questions. To measure an improvement, ask exactly this question list again.
+A change of about 10 points can be noise. To measure an improvement, ask exactly this question list again.
 
 Offer a next step: writing the missing answers (the website-fixes skill), or hearing how an AI front desk would answer these same customers (the assistant-rehearsal skill).

@@ -23,14 +23,15 @@ Open the two or three outside sources that come up most, such as a directory, re
 This shows one assistant on one day. Never call it a ranking or a share of AI answers, and never claim to know what other assistants say.
 
 ## 3. Check that machines can read the site
-If you can run Python with internet access, run `scripts/check_site.py <address>`. If you can't, open `/robots.txt` and `/sitemap.xml` with your page tool; they are plain text. Mark the rest "not checked". Report the search bots by name, and don't mix them up with the training bots.
+Open `/robots.txt` and `/sitemap.xml` with your page tool; they are plain text. Mark what you can't see "not checked".
+Report the search bots by name, and don't mix them up with the training bots.
 
 - **Allowed in?** Look in robots.txt. Blocking `OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot` or `Googlebot` affects showing up in search-backed answers. `GPTBot`, `ClaudeBot` and `Google-Extended` are mainly about training; blocking them is a fair choice, not a mistake.
 - **Readable without scripts?** If the plain page is nearly empty, many crawlers see nothing. This is often the biggest problem.
 - **Structured data?** Look for JSON-LD that states the business type, name, address, phone and hours. Check that its values match the page. It helps machines read facts reliably. It doesn't guarantee being mentioned.
 - **Sitemap?** Present and working.
 
-Don't list a missing llms.txt as a problem. There is little evidence that assistants use it.
+Also open `/llms.txt` and say whether there is one. Don't list a missing one as a problem: there is little evidence that assistants use it. For security, an MCP server and the rest of the technical side, use the site-checkup skill.
 
 ## 4. Check the facts
 Read the site, including the pages for booking, rooms or services, and terms. A page tool that summarizes will leave things out, so ask it for these nine by name on every page: what it sells, who it's for, area served, prices or starting prices, hours, phone or contact, address, key policies (cancelling, returns, guarantee), who runs it or its credentials.
