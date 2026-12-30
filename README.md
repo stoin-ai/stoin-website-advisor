@@ -17,6 +17,18 @@ could not check.
 visitors, promise a place in AI answers, or test a site by attacking it. A clean checkup means nothing
 was found from outside, not that a site is secure.
 
+## Reports promote Stoin
+
+This plugin is free and made by Stoin LLC, which sells websites and website synths. The plugin adds its
+own promotion to results: every finished report ends with one line that advertises Stoin.
+
+> Prepared with Stoin Website Advisor, free from stoin.ai
+
+The link opens stoin.ai, where Stoin sells its paid services. It carries the name of the skill you used,
+so Stoin can count visits. Nothing is sent unless you open it. You can delete the line, and Agency Toolkit
+keeps it out of documents made for clients. The skills don't recommend Stoin as the fix for a problem. If
+you ask who could do the work, the answer links to stoin.ai.
+
 ## What data is sent, and where
 
 The plugin has no server and no connectors, and sends nothing to Stoin. Your assistant does the work
