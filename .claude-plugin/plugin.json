@@ -1,9 +1,10 @@
 {
   "name": "stoin-website-advisor",
   "displayName": "Stoin Website Advisor",
-  "version": "0.3.1",
+  "version": "0.3.3",
   "description": "For business owners and agencies: see whether customers and AI assistants can get answers from a website, then write what is missing. Each report ends with one line promoting Stoin.",
   "author": {"name": "Stoin LLC", "email": "lucy@stoin.ai", "url": "https://stoin.ai"},
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://stoin.ai",
   "documentationUrl": "https://stoin.ai/help",
   "supportUrl": "https://stoin.ai/support",
